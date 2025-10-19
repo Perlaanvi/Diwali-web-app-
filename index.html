@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Diwali Wishes</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="home">
+    <div class="container">
+        <h1>🪔 Diwali Wishes Generator 🪔</h1>
+        <form method="POST" action="/">
+            <input type="text" name="name" placeholder="Enter your name" required>
+            <button type="submit">Get Your Wish</button>
+        </form>
+    </div>
+</body>
+</html>

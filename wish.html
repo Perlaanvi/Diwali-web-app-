@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Diwali!</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="wish">
+    <canvas id="fireworks"></canvas>
+
+    <div class="card">
+        <h1>🎇 Happy Diwali, {{ name }}! 🎇</h1>
+        <p class="quote">"{{ quote }}"</p>
+        <p class="from">✨ With love, From <span class="madhu-name">Perla Maddhaiah</span> ✨</p>
+        <a href="/" class="back-btn">Make Another Wish</a>
+    </div>
+
+    <script src="{{ url_for('static', filename='fireworks.js') }}"></script>
+</body>
+</html>
